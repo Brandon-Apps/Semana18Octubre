@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Census</string>
+    <string name="ErrorMSG">Error when adding info</string>
+    <string name="ErrorMSGUpdate">Error when updating info</string>
+    <string name="ErrorMSGDelete">Delete error</string>
+    <string name="ErrorMSGGetall">Get error</string>
+    <string name="ErrorMSGGetID">ID error</string>
+    <string name="ErrorMSG404">Error404</string>
+</resources>

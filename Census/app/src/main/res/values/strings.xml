@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Census</string>
+    <string name="ErrorMSG">Error al añadir la informacion</string>
+    <string name="ErrorMSGUpdate">Error al actualizar la info</string>
+    <string name="ErrorMSGDelete">Error al borrar</string>
+    <string name="ErrorMSGGetall">Error al obtener todo</string>
+    <string name="ErrorMSGGetID">Error al obtener con ID</string>
+    <string name="ErrorMSG404">Error404</string>
+</resources>
